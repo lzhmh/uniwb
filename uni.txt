@@ -1,5 +1,9 @@
 ﻿联信频道数据收集自网络上的非商业分享261018开通IPV6
-新闻HU49,#genre#
+新闻HU50,#genre#
+
+凤凰中文,http://156.238.224.170:7001/fhx.php?id=cn$洛矶
+凤凰资讯,http://156.238.224.170:7001/fhx.php?id=info$洛矶
+凤凰香港,http://156.238.224.170:7001/fhx.php?id=hk$洛矶
 
 凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8$bo
 凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8$bo
@@ -13,7 +17,6 @@
 凤凰中文,http://l8221706.dpdns.org/fhx.php?id=fhzw$香港l8
 凤凰香港,http://l8221706.dpdns.org/fhx.php?id=fhhk$香港l8
 
-凤凰中文,http://156.238.224.170:7001/fhx.php?id=cn$洛杉矶
 凤凰资讯,http://183.236.161.115:8960/live1171.m3u8$阳江移
 凤凰中文,http://120.238.84.45:9901/tsfile/live/1007_1.m3u8$梅州移
 
@@ -212,7 +215,7 @@ CCTV16,http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8$宣城移
 辽宁体育,http://fuxin.yunjifei.top:999/tsfile/live/1003_1.m3u8$阜新信#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnty$密苏里
 
 安徽体育,http://112.27.145.212:9902/tsfile/live/1522_1.m3u8$阜阳移#
-辽宁体育,http://101.wifi98.com:9001/udp/232.0.0.164:1234$辽联
+辽宁体育,http://120.76.248.139/live/bfgd/4200000611.m3u8$北广#http://101.wifi98.com:9001/udp/232.0.0.164:1234$辽联
 西安体育,http://gxlive.snrtv.com/sx7-SD.m3u8
 
 睛彩青少,http://192.187.124.34:81/live/jcqs.m3u8$堪萨斯
@@ -320,8 +323,6 @@ CCTV16,http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8$宣城移
 ///end
 联通电信,#genre#
 ///_1204
-中天新闻,http://dev.sugonedu.com:8081/live/999ztxw.m3u8$dev
-
 寰宇新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv$阿什本#http://xsmt.ccwu.cc/xsmt/smt.php?id=2501$xsmt#
 TVBSHD,http://xsmt.ccwu.cc/xsmt/smt.php?id=735$xsmt
 中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv$阿什本
@@ -335,6 +336,7 @@ TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8$d
 
 中天新闻,http://iactive-clink.com:8081/live/111ztxw.m3u8$ia
 中天新闻,http://111.0.115.129:8081/live/000ztxw.m3u8$111
+中天新闻,http://dev.sugonedu.com:8081/live/999ztxw.m3u8$dev
 
 中旺电视,http://38.64.72.148/hls/modn/list/4010/playlist.m3u8$洛杉矶
 新唐人,https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8$官网#https://livedata.cloudokyo.cloud/hls/424e5248-02c2-47f3-9435-28877812d25c/hls_480p/video.m3u8$官网
