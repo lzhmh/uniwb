@@ -4,7 +4,7 @@
 //"spider":"https://gitee.com/hnkfmh/Mobtee/raw/master/fan.jar",
 //"spider":"https://gitee.com/hnkfmh/jsjar/raw/master/天微.jar",
 //数据接口说明：{"key":"key_〔资源名称〕","name":"『资源名称","type":0,"api":"csp_〔jar内文件名称〕","searchable":1,"quickSearch":1,"filterable":0,"jar":"〔jar文件地址〕","ext":"〔txt json文件地址〕","playUrl":"〔播放解析地址〕","categories":["〔自定义官源资源列表〕","〔自定义官源资源列表〕"] },
-{"spider":"https://raw.githubusercontent.com/lzhmh/jsjar/main/天微.jar",
+{"spider":"https://gh-proxy.com/https://raw.githubusercontent.com/longgogo/jar/refs/heads/main/天微.jar",
 
 //---------------以下复制---------2uni--github-----------
   "lives":[{"name":"UH📺J", "type":0,"url":"https://cdn.jsdelivr.net/gh/lzhmh/uniwb@main/uniwb.txt","epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}","logo":"https://raw.githubusercontent.com/fanmingming/live/main/tv/{name}.png"},
