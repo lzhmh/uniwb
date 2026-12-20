@@ -7,7 +7,7 @@
 
 //---------------以下复制---------2uni--github-----------
   "lives":[ {"name":"UH📺G","type":0,"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/uniwb/main/uni.txt","epg": "https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"},
-  {"name":"UH📺R","type":0,"url":"uni.txt","epg": "https://epg.112114.xyz/?ch={name}&date={date}","logo":"./tvlogo{name}.png"},
+  {"name":"UH📺R","type":0,"url":"./uni.txt","epg": "https://epg.112114.xyz/?ch={name}&date={date}","logo":"./tvlogo/{name}.png"},
   {"name":"UH📺J", "type":0,"url":"https://cdn.jsdelivr.net/gh/lzhmh/uniwb@main/uni.txt","epg": "https://epg.112114.xyz/?ch={name}&date={date}","logo":"https://raw.githubusercontent.com/lzhmh/tvlogo/main/{name}.png"}],
 "sites":[{"key":"csp_DouDou","name":"豆瓣UHV52","type":3,"api":"csp_DouDou","searchable":0,"quickSearch":0,"filterable":1},
 //--------以上复制-------20261219---------------------
