@@ -336,26 +336,12 @@ CCTV16,http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8$宣城移
 ///end
 联通电信,#genre#
 ///_1204
-中天新闻,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=3$43#http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzEyOC4xNC4yMDYuMTY2L3B1bGwtZjUtbXB0Y3AuZmxpdmUuZG91eWluY2RuLmNvbS9saXZlL3p0eHcuZmx2&key=888$206
+中天新闻,http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzEyOC4xNC4yMDYuMTY2L3B1bGwtZjUtbXB0Y3AuZmxpdmUuZG91eWluY2RuLmNvbS9saXZlL3p0eHcuZmx2&key=888$206
 
-寰宇新闻,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=3$43#http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzEyOC4xNC4yMDYuMTY2L3B1bGwtZjUtbXB0Y3AuZmxpdmUuZG91eWluY2RuLmNvbS9saXZlL2h5eHcuZmx2&key=888$206
-TVBSHD,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=3$43#http://xsmt.ccwu.cc/xsmt/smt.php?id=735$xsmt
-寰宇台湾,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=3$43
-东森新闻,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=3$43
-东森财经,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=50&s=3$43
-华视新闻,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=3$43
+寰宇新闻,http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzEyOC4xNC4yMDYuMTY2L3B1bGwtZjUtbXB0Y3AuZmxpdmUuZG91eWluY2RuLmNvbS9saXZlL2h5eHcuZmx2&key=888$206
 
 寰宇新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv$阿什本#http://128.14.206.166/pull-f5-mptcp.flive.douyincdn.com/live/hyxw.flv$阿什本#http://xsmt.ccwu.cc/xsmt/smt.php?id=2501$xsmt#
 中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv$阿什本
-
-TVBS新闻,https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8$hr
-
-中天新闻,https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8$d2
-东森新闻,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8$d2
-TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8$d2
-三立新闻,https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8$d2
-中视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8$d2
-华视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8$d2
 
 中天新闻,http://iactive-clink.com:8081/live/111ztxw.m3u8$ia
 中天新闻,http://111.0.115.129:8081/live/000ztxw.m3u8$111
@@ -404,6 +390,21 @@ CCTV13,http://222.213.105.65:7788/608807423$德阳信
 都业华直播,https://iptv.catvod.com/douyin/992023778128$iptv
 股道直播,http://footyun.top:35455/douyin/75636502992$foot
 都业华直播,http://footyun.top:35455/douyin/992023778128$foot
+
+中天新闻,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=3$43
+寰宇新闻,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=3$43
+TVBSHD,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=3$43#http://xsmt.ccwu.cc/xsmt/smt.php?id=735$xsmt
+寰宇台湾,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=3$43
+东森新闻,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=3$43
+东森财经,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=50&s=3$43
+华视新闻,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=3$43
+中天新闻,https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8$d2
+东森新闻,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8$d2
+TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8$d2
+三立新闻,https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8$d2
+中视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8$d2
+华视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8$d2
+TVBS新闻,https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8$hr
 
 ///end
 央视音乐,#genre#
