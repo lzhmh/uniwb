@@ -85,7 +85,8 @@ CCTV13,http://113.25.252.226:9901/tsfile/live/1017_1.m3u8$晋中信
 
 翡翠台,http://183.239.108.37:1698/hls/92/index.m3u8$汕头移
 明珠台,http://183.239.108.37:1698/hls/93/index.m3u8$汕头移
-翡翠台,http://116.76.254.170:44330/tsfile/live/1008_1.m3u8$天威16
+翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv$阿什本
+无线新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv$阿什本#http://128.14.206.166/pull-f5-mptcp.flive.douyincdn.com/live/wxxw.flv$阿什本
 明珠台,http://116.76.254.170:44330/tsfile/live/1009_1.m3u8$天威16
 
 环球电视,http://utv1.hqtvzb.com:9999/hls/world.m3u8$官网
@@ -142,9 +143,9 @@ CCTV16,http://221.7.49.226:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&a
 
 CCTV5,http://120.198.86.251:9901/tsfile/live/1022_1.m3u8$梅州移
 CCTV5+,http://120.198.86.251:9901/tsfile/live/1023_1.m3u8$梅州移
-广东体育,http://120.198.86.251:9901/tsfile/live/1011_1.m3u8$梅州移
-风云足球,http://120.198.86.251:9901/tsfile/live/1087_1.m3u8$梅州移
 
+CCTV5,http://121.57.88.206:898/hls/5/index.m3u8$额信
+CCTV5+,http://121.57.88.206:898/hls/18/index.m3u8$额信
 CCTV5,http://keke.kandiantv.cn/migu720p.php?id=641886683$keke
 CCTV5+,http://keke.kandiantv.cn/migu720p.php?id=641886773$keke
 
@@ -177,8 +178,9 @@ CCTV16,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv16hd$密苏里
 CCTV5+,http://112.27.5.218:9901/tsfile/live/faacts/0016_1.m3u8$宣城移
 CCTV16,http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8$宣城移
 
-爱羽客,http://60.4.28.142:4000/udp/239.253.93.202:6380$lbds#http://60.30.67.44:8834/udp/225.1.2.1:5002$津联#http://60.30.67.45:8834/udp/225.1.2.1:5002$津联#http://330459.xyz:8188/udp/225.1.2.1:5002$津联#http://emby.xlangnan.cn:10316/udp/239.254.201.214:7264$lbds#http://emby.xlangnan.cn:10316/udp/239.254.201.214:7264$冀信#http://www.sjwyp.com:4022/udp/239.254.201.214:7264$lbds
+爱羽客,http://60.30.67.44:8834/udp/225.1.2.1:5002$津联#http://60.30.67.45:8834/udp/225.1.2.1:5002$津联#http://111.167.224.156:4022/udp/225.1.2.1:5002$津联#http://111.227.202.189:4022/udp/239.254.201.214:7264$冀信#http://117.8.142.119:8834/udp/225.1.2.1:5002$津联#http://117.8.143.247:8834/udp/225.1.2.1:5002$津联#http://117.9.44.129:8188/udp/225.1.2.1:5002$津联#http://117.9.45.217:4022/udp/225.1.2.1:5002$津联#http://330459.xyz:8188/udp/225.1.2.1:5002$津联#http://emby.xlangnan.cn:10316/udp/239.254.201.214:7264$冀信#http://60.4.28.142:4000/udp/239.253.93.202:6380$冀联#http://www.sjwyp.com:4022/udp/239.254.201.214:7264$冀信
 
+广东体育,http://120.198.86.251:9901/tsfile/live/1011_1.m3u8$梅州移
 广东体育,http://61.143.43.2:9901/tsfile/live/1001_1.m3u8$珠海信
 广东体育,http://183.239.248.218:8181/tsfile/live/1041_1.m3u8$湛江移
 广东体育,http://167.88.62.43:64013/0.ts$达拉斯
@@ -195,8 +197,10 @@ CCTV16,http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8$宣城移
 央视台球,http://112.92.129.96:9898/hls/117/index.m3u8$梅州联
 新视觉,http://112.92.129.96:9898/hls/107/index.m3u8$梅州联
 
+风云足球,http://120.198.86.251:9901/tsfile/live/1087_1.m3u8$梅州移
 吉林篮球,http://124.235.218.154:8800/udp/239.37.0.212:5540$吉信#http://124.235.218.154:8800/udp/239.37.0.216:5540$吉信
 北京体育,http://111.196.133.116:20000/udp/239.3.1.243:8000$京联#http://114.254.36.150:8888/udp/239.3.1.243:8000$京联#http://124.64.217.222:8686/udp/239.3.1.243:8000$京联#http://joyznm.i234.me:20000/udp/239.3.1.243:8000$京联#http://www.taoli.website:23234/udp/239.3.1.243:8000$京联
+北京体育,http://106.120.39.118:4022/udp/225.1.8.23:8002$京腾#http://123.112.181.227:4022/udp/239.3.1.243:8000$京联
 
 纬来体育,rtmp://f13h.mine.nu/sat/tv721$f13#http://60.248.77.83/sat/tv721.flv$60
 
@@ -313,7 +317,7 @@ CCTV高尔夫网球,http://206.187.210.30/sf/yt.php?l=1&type=play&id=gefwq$hk
 寰宇新闻,http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzEyOC4xNC4yMDYuMTY2L3B1bGwtZjUtbXB0Y3AuZmxpdmUuZG91eWluY2RuLmNvbS9saXZlL2h5eHcuZmx2&key=888$206
 
 寰宇新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv$阿什本#http://128.14.206.166/pull-f5-mptcp.flive.douyincdn.com/live/hyxw.flv$阿什本
-中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv$阿什本
+中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv$阿什本#http://128.14.206.166/pull-f5-mptcp.flive.douyincdn.com/live/ztxw.flv$阿什本
 
 中天新闻,http://111.0.115.129:8081/live/000ztxw.m3u8$111
 中天新闻,http://dev.sugonedu.com:8081/live/999ztxw.m3u8$dev
