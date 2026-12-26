@@ -18,7 +18,7 @@
  {"key":"lf_js_lf_live","name":"电视直播","type":3,"api":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.js","style":{"type":"oval"},"searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"ext":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.txt"},
  {"key": "csp_LocalFile","name": "💻本地视频","type": 3,"api": "csp_LocalFile","searchable": 0,"quickSearch": 0,"filterable": 0,"type_flag": 0,"jar": "https://raw.githubusercontent.com/lzhmh/jsjar/main/custom_spider.jar"},
  {"key": "Aid","name": "🚑急救┃教学","type": 3,"api": "csp_FirstAid","searchable": 0,"quickSearch": 0,"changeable": 0,"style": {"type": "rect","ratio": 3.8}},
- {"key": "APP应用","name": "华影应用","type": 3,"api": "csp_Market","searchable": 0,"changeable": 0,"ext": "https://raw.githubusercontent.com/lzhmh/jsjar/main/app.json","jar": "https://raw.githubusercontent.com/lzhmh/jsjar/main/app.jar"},
+ {"key": "APP应用","name": "华影应用","type": 3,"api": "csp_Market","searchable": 0,"changeable": 0,"ext": "https://raw.githubusercontent.com/lzhmh/jsjar/main/app.json","jar": "https://raw.githubusercontent.com/lzhmh/jsjar/refs/heads/main/pg.jar"},
  
 {"key":"csp_Ikanbot","name": "👾Ikanbot","type": 3,"api": "csp_Ikanbot","searchable": 1,"quickSearch": 1,"filterable": 1,"ext":"https://ikanbot.com/","jar": "https://raw.githubusercontent.com/lzhmh/jsjar/main/XYQ.jar"},
 {"key":"非凡","name":"🥇非凡","type":1,"api":"https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/","searchable":1,"quickSearch":1,"filterable":0,"playerType":2},
