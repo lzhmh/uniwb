@@ -18,22 +18,6 @@
 {"key":"三六零弹幕","name":"💘三六┃弹幕","type":3,"api":"csp_Sp360","searchable":1,"filterable":1,"changeable":1,"ext":{"danmu":true},"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
 {"key":"糯米弹幕","name":"💘糯米｜弹幕","type":3,"api":"csp_Nmys","searchable":1,"quickSearch":1,"filterable":1,"ext":{"danmu":true},"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
 {"key":"New6v","name":"磁力｜New6V","type":3,"api":"csp_New6v","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://www.xb6v.com","jar": "https://raw.githubusercontent.com/lzhmh/jsjar/main/custom_spider.jar"},
-{"key":"New6v","name":"🎃New6V┃磁力","type":3,"api":"csp_New6v","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://www.xb6v.com","jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
-{"key":"剧迷","name":"🎃剧迷┃磁力","type":3,"api":"csp_MeijuMi","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
-{"key":"电影","name":"🎃Mp4┃磁力","type":3,"api":"csp_Mp4Mov","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
-{"key":"天堂","name":"🎃美剧┃磁力","type":3,"api":"csp_MeijuTT","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
-
-//------------可打开但空-------
-{"key":"西瓜视频","name":"💡西瓜｜影视","type":3,"api":"csp_AmuXiguaV2","searchable":1,"quickSearch":0,"filterable":0,"changeable":0,"style":{"type":"rect","ratio":1.597},"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
-{"key":"素白白","name":"💡白白x影视","type":3,"api":"csp_Subaibai","searchable":1,"quickSearch":1,"filterable":1,"ext":"http://subaibai.com","jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
-{"key":"全网影视","name":"💡全网｜影视","type":3,"api":"csp_Quanwk","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://www.91qkw.com","jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
-{"key":"奇优影视","name":"💡奇优｜影视","type":3,"api":"csp_Qiyou","searchable":1,"quickSearch":1,"filterable":1,"ext":"http://www.dyxz2.com/","jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
-{"key":"饺子影视","name":"💡饺子｜影视","type":3,"api":"csp_Jiaozi","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
-{"key":"1905","name":"💡1905｜影视","type":3,"api":"csp_Web1905","searchable":1,"quickSearch":0,"filterable":0,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
-{"key":"骚火影视1","name":"💡骚火｜影视","type":3,"api":"csp_SaoHuo","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
-{"key":"瓜子影视1","name":"💡瓜子｜影视","type":3,"api":"csp_Gz360","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
-{"key":"移动云盘","name":"💡移动｜影视","type":3,"api":"csp_YDjisu","searchable":1,"changeable":1,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
-///---------------可打开但空-------end
 
  {"key":"lf_js_lf_live","name":"电视直播","type":3,"api":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.js","style":{"type":"oval"},"searchable":1,"changeable":0,"quickSearch":1,"filterable":1,"ext":"https://raw.githubusercontent.com/lzhmh/jsjar/main/if.txt"},
  {"key": "csp_LocalFile","name": "💻本地视频","type": 3,"api": "csp_LocalFile","searchable": 0,"quickSearch": 0,"filterable": 0,"type_flag": 0,"jar": "https://raw.githubusercontent.com/lzhmh/jsjar/main/custom_spider.jar"},
@@ -147,6 +131,22 @@
 {"key":"酷奇","name":"🎤酷奇┃MV","type":3,"api":"https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js","ext":"https://gitlab.com/fantaiying/ext/-/raw/main/酷奇MV.js","style":{"type":"rect","ratio":1.597},"searchable":0,"quickSearch":0,"changeable":0},
 {"key":"MTV","name":"🎧明星┃MV","type":3,"api":"csp_Bili","style":{"type":"rect","ratio":1.597},"searchable":0,"quickSearch":0,"changeable":0,"ext":"https://gitlab.com/fantaiying/ext/-/raw/main/MTV.json"},
 {"key":"ffBBB","name":"🌐Bilibili","type":3,"api":"csp_Bili","searchable":0,"quickSearch":0,"filterable":1,"ext":"https://raw.githubusercontent.com/c120487/00/main/ext/00bili1028.json"},
+
+//------------可打开但空-------
+{"key":"西瓜视频","name":"💡西瓜｜影视","type":3,"api":"csp_AmuXiguaV2","searchable":1,"quickSearch":0,"filterable":0,"changeable":0,"style":{"type":"rect","ratio":1.597},"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
+{"key":"素白白","name":"💡白白x影视","type":3,"api":"csp_Subaibai","searchable":1,"quickSearch":1,"filterable":1,"ext":"http://subaibai.com","jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
+{"key":"全网影视","name":"💡全网｜影视","type":3,"api":"csp_Quanwk","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://www.91qkw.com","jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
+{"key":"奇优影视","name":"💡奇优｜影视","type":3,"api":"csp_Qiyou","searchable":1,"quickSearch":1,"filterable":1,"ext":"http://www.dyxz2.com/","jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
+{"key":"饺子影视","name":"💡饺子｜影视","type":3,"api":"csp_Jiaozi","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
+{"key":"1905","name":"💡1905｜影视","type":3,"api":"csp_Web1905","searchable":1,"quickSearch":0,"filterable":0,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
+{"key":"骚火影视1","name":"💡骚火｜影视","type":3,"api":"csp_SaoHuo","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
+{"key":"瓜子影视1","name":"💡瓜子｜影视","type":3,"api":"csp_Gz360","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
+{"key":"移动云盘","name":"💡移动｜影视","type":3,"api":"csp_YDjisu","searchable":1,"changeable":1,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
+
+{"key":"剧迷","name":"🎃剧迷┃磁力","type":3,"api":"csp_MeijuMi","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
+{"key":"电影","name":"🎃Mp4┃磁力","type":3,"api":"csp_Mp4Mov","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
+{"key":"天堂","name":"🎃美剧┃磁力","type":3,"api":"csp_MeijuTT","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/欧歌.jar"},
+///---------------可打开但空-------end
 //---------------------------
 {"key":"csp_Live2Vod_1","name":"💕电视直播","type":3,"api":"csp_Live2Vod","searchable":0,"ext":"问道华影$https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/pd/main/30mob.php","jar":"https://raw.githubusercontent.com/lzhmh/jsjar/main/candymuj.jar"}],
 //-----------------------key end----------
@@ -154,7 +154,16 @@
        {"name":"解析聚合","type":3,"url":"Demo"},
        {"name":"Json并发","type":2,"url":"Parallel"},
        {"name":"Json轮询","type":2,"url":"Sequence"},
-       {"name":"播放不了点我试试吧","type": 3,"url":"Web" },
+	   
+	   {"name":"欧歌解析","type":"1","url":"https://欧歌解析.v.nxog.top/m/jx.php?ou=公众号欧歌APP&mz=0&url=","ext":{"header":{"user-agent":"Mozilla/5.0(Linux;Android13;V2049ABuild/TP1A.220624.014;wv)AppleWebKit/537.36(KHTML,likeGecko)Version/4.0Chrome/116.0.0.0MobileSafari/537.36"}}},
+	   {"name":"-关注-","type":1,"url":"https://欧歌解析.v.nxog.top/m/jx.php?ou=公众号欧歌APP&mz=1&url="},
+	   {"name":"-欧歌-","type":1,"url":"https://欧歌解析.v.nxog.top/m/jx.php?ou=公众号欧歌APP&mz=2&url="},
+	   {"name":"-公众号-","type":1,"url":"https://欧歌解析.v.nxog.top/m/jx.php?ou=公众号欧歌APP&mz=3&url="},
+	   {"name":"欧歌APP","type":1,"url":"https://欧歌解析.v.nxog.top/m/jx.php?ou=公众号欧歌APP&mz=8&url="},
+	   {"name":"线路1","type":0,"url":"https://bfq.cfwlgzs.cn/player?url=","ext":{"header":{"user-agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/110.0.0.0Safari/537.36Edg/110.0.1587.57"}}},
+	   {"name":"线路5","type":0,"url":"https://cdn.zyc888.top/?url="},
+	   {"name":"线路6","type":0,"url":"https://jx.yangtu.top?url="},
+	   {"name":"线路7","type":0,"url":"https://player.mrgaocloud.com/player/?url="},
 
        {"name":"免費影視解析","url":"http://json.g9.pub:66/?url=","isActive":true,"id":9},
        {"name":"小藝","url":"https://xjx.tvcms.top/api/?key=86e9e99ae4e23391b0531a2489f57273&url=","isActive":true},
@@ -255,7 +264,6 @@
        {"name":"🐱7号","type":0,"url":"https://yparse.jn1.cc/index.php?url=","ext":{"header":{"User-Agent":"Mozilla/5.0"}}},
        {"name":"🐱8号","type":0,"url":"https://jx.zui.cm/?url=","ext":{"header":{"User-Agent":"Mozilla/5.0"}}},
        {"name":"🐱9号","type":0,"url":"https://vip.fuqizhishi.com/?v=","ext":{"header":{"User-Agent":"Mozilla/5.0"}}},
-       {"name":"🐱10号","type":0,"url":"https://jx.m3u8.tv/jiexi/?url=","ext":{"header":{"User-Agent":"Mozilla/5.0"}}},
        {"name":"🐱11号","type":0,"url":"https://z1.m1907.cn/?jx=","ext":{"header":{"User-Agent":"Mozilla/5.0"}}},
        {"name":"🐱12号","type":0,"url":"https://www.mtosz.com/m3u8.php?url=","ext":{"header":{"User-Agent":"Mozilla/5.0"}}},
        {"name":"🐱13号","type":0,"url":"https://1717.ntryjd.net/yunapi/?url=","ext":{"header":{"User-Agent":"Mozilla/5.0"}}},
